@@ -1,0 +1,872 @@
+[
+  {
+    "name": "USA",
+    "href": "https://www.datacentermap.com/usa/",
+    "dataCenterCount": 3881
+  },
+  {
+    "name": "Canada",
+    "href": "https://www.datacentermap.com/canada/",
+    "dataCenterCount": 283
+  },
+  {
+    "name": "Mexico",
+    "href": "https://www.datacentermap.com/mexico/",
+    "dataCenterCount": 62
+  },
+  {
+    "name": "Kazakhstan",
+    "href": "https://www.datacentermap.com/kazakhstan/",
+    "dataCenterCount": 15
+  },
+  {
+    "name": "Germany",
+    "href": "https://www.datacentermap.com/germany/",
+    "dataCenterCount": 466
+  },
+  {
+    "name": "Norway",
+    "href": "https://www.datacentermap.com/norway/",
+    "dataCenterCount": 85
+  },
+  {
+    "name": "France",
+    "href": "https://www.datacentermap.com/france/",
+    "dataCenterCount": 316
+  },
+  {
+    "name": "Japan",
+    "href": "https://www.datacentermap.com/japan/",
+    "dataCenterCount": 245
+  },
+  {
+    "name": "United Kingdom",
+    "href": "https://www.datacentermap.com/united-kingdom/",
+    "dataCenterCount": 487
+  },
+  {
+    "name": "Paraguay",
+    "href": "https://www.datacentermap.com/paraguay/",
+    "dataCenterCount": 7
+  },
+  {
+    "name": "Ethiopia",
+    "href": "https://www.datacentermap.com/ethiopia/",
+    "dataCenterCount": 6
+  },
+  {
+    "name": "India",
+    "href": "https://www.datacentermap.com/india/",
+    "dataCenterCount": 271
+  },
+  {
+    "name": "Argentina",
+    "href": "https://www.datacentermap.com/argentina/",
+    "dataCenterCount": 43
+  },
+  {
+    "name": "Poland",
+    "href": "https://www.datacentermap.com/poland/",
+    "dataCenterCount": 97
+  },
+  {
+    "name": "Hong Kong",
+    "href": "https://www.datacentermap.com/hong-kong/",
+    "dataCenterCount": 85
+  },
+  {
+    "name": "South Africa",
+    "href": "https://www.datacentermap.com/south-africa/",
+    "dataCenterCount": 60
+  },
+  {
+    "name": "Singapore",
+    "href": "https://www.datacentermap.com/singapore/",
+    "dataCenterCount": 65
+  },
+  {
+    "name": "Australia",
+    "href": "https://www.datacentermap.com/australia/",
+    "dataCenterCount": 265
+  },
+  {
+    "name": "South Korea",
+    "href": "https://www.datacentermap.com/south-korea/",
+    "dataCenterCount": 85
+  },
+  {
+    "name": "Indonesia",
+    "href": "https://www.datacentermap.com/indonesia/",
+    "dataCenterCount": 183
+  },
+  {
+    "name": "The Netherlands",
+    "href": "https://www.datacentermap.com/the-netherlands/",
+    "dataCenterCount": 185
+  },
+  {
+    "name": "Brazil",
+    "href": "https://www.datacentermap.com/brazil/",
+    "dataCenterCount": 195
+  },
+  {
+    "name": "Finland",
+    "href": "https://www.datacentermap.com/finland/",
+    "dataCenterCount": 89
+  },
+  {
+    "name": "United Arab Emirates",
+    "href": "https://www.datacentermap.com/united-arab-emirates/",
+    "dataCenterCount": 55
+  },
+  {
+    "name": "Sweden",
+    "href": "https://www.datacentermap.com/sweden/",
+    "dataCenterCount": 110
+  },
+  {
+    "name": "Spain",
+    "href": "https://www.datacentermap.com/spain/",
+    "dataCenterCount": 188
+  },
+  {
+    "name": "Philippines",
+    "href": "https://www.datacentermap.com/philippines/",
+    "dataCenterCount": 36
+  },
+  {
+    "name": "Malaysia",
+    "href": "https://www.datacentermap.com/malaysia/",
+    "dataCenterCount": 109
+  },
+  {
+    "name": "Oman",
+    "href": "https://www.datacentermap.com/oman/",
+    "dataCenterCount": 16
+  },
+  {
+    "name": "Portugal",
+    "href": "https://www.datacentermap.com/portugal/",
+    "dataCenterCount": 44
+  },
+  {
+    "name": "New Zealand",
+    "href": "https://www.datacentermap.com/new-zealand/",
+    "dataCenterCount": 57
+  },
+  {
+    "name": "Austria",
+    "href": "https://www.datacentermap.com/austria/",
+    "dataCenterCount": 53
+  },
+  {
+    "name": "Nigeria",
+    "href": "https://www.datacentermap.com/nigeria/",
+    "dataCenterCount": 22
+  },
+  {
+    "name": "Switzerland",
+    "href": "https://www.datacentermap.com/switzerland/",
+    "dataCenterCount": 113
+  },
+  {
+    "name": "Angola",
+    "href": "https://www.datacentermap.com/angola/",
+    "dataCenterCount": 10
+  },
+  {
+    "name": "Italy",
+    "href": "https://www.datacentermap.com/italy/",
+    "dataCenterCount": 202
+  },
+  {
+    "name": "China",
+    "href": "https://www.datacentermap.com/china/",
+    "dataCenterCount": 364
+  },
+  {
+    "name": "Denmark",
+    "href": "https://www.datacentermap.com/denmark/",
+    "dataCenterCount": 81
+  },
+  {
+    "name": "Saudi Arabia",
+    "href": "https://www.datacentermap.com/saudi-arabia/",
+    "dataCenterCount": 53
+  },
+  {
+    "name": "Thailand",
+    "href": "https://www.datacentermap.com/thailand/",
+    "dataCenterCount": 57
+  },
+  {
+    "name": "Turkey",
+    "href": "https://www.datacentermap.com/turkey/",
+    "dataCenterCount": 76
+  },
+  {
+    "name": "Greece",
+    "href": "https://www.datacentermap.com/greece/",
+    "dataCenterCount": 24
+  },
+  {
+    "name": "Cyprus",
+    "href": "https://www.datacentermap.com/cyprus/",
+    "dataCenterCount": 18
+  },
+  {
+    "name": "Guam",
+    "href": "https://www.datacentermap.com/guam/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Colombia",
+    "href": "https://www.datacentermap.com/colombia/",
+    "dataCenterCount": 41
+  },
+  {
+    "name": "Hungary",
+    "href": "https://www.datacentermap.com/hungary/",
+    "dataCenterCount": 17
+  },
+  {
+    "name": "Uzbekistan",
+    "href": "https://www.datacentermap.com/uzbekistan/",
+    "dataCenterCount": 6
+  },
+  {
+    "name": "Romania",
+    "href": "https://www.datacentermap.com/romania/",
+    "dataCenterCount": 63
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "href": "https://www.datacentermap.com/bosnia-and-herzegovina/",
+    "dataCenterCount": 4
+  },
+  {
+    "name": "Chile",
+    "href": "https://www.datacentermap.com/chile/",
+    "dataCenterCount": 66
+  },
+  {
+    "name": "El Salvador",
+    "href": "https://www.datacentermap.com/el-salvador/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Panama",
+    "href": "https://www.datacentermap.com/panama/",
+    "dataCenterCount": 17
+  },
+  {
+    "name": "Ukraine",
+    "href": "https://www.datacentermap.com/ukraine/",
+    "dataCenterCount": 37
+  },
+  {
+    "name": "New Caledonia",
+    "href": "https://www.datacentermap.com/new-caledonia/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Dominican Republic",
+    "href": "https://www.datacentermap.com/dominican-republic/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Madagascar",
+    "href": "https://www.datacentermap.com/madagascar/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Botswana",
+    "href": "https://www.datacentermap.com/botswana/",
+    "dataCenterCount": 5
+  },
+  {
+    "name": "Guatemala",
+    "href": "https://www.datacentermap.com/guatemala/",
+    "dataCenterCount": 7
+  },
+  {
+    "name": "Bulgaria",
+    "href": "https://www.datacentermap.com/bulgaria/",
+    "dataCenterCount": 31
+  },
+  {
+    "name": "Mayotte",
+    "href": "https://www.datacentermap.com/mayotte/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Iraq",
+    "href": "https://www.datacentermap.com/iraq/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Mongolia",
+    "href": "https://www.datacentermap.com/mongolia/",
+    "dataCenterCount": 7
+  },
+  {
+    "name": "Morocco",
+    "href": "https://www.datacentermap.com/morocco/",
+    "dataCenterCount": 14
+  },
+  {
+    "name": "Estonia",
+    "href": "https://www.datacentermap.com/estonia/",
+    "dataCenterCount": 12
+  },
+  {
+    "name": "Czech Republic",
+    "href": "https://www.datacentermap.com/czech-republic/",
+    "dataCenterCount": 54
+  },
+  {
+    "name": "Lithuania",
+    "href": "https://www.datacentermap.com/lithuania/",
+    "dataCenterCount": 19
+  },
+  {
+    "name": "Luxembourg",
+    "href": "https://www.datacentermap.com/luxembourg/",
+    "dataCenterCount": 16
+  },
+  {
+    "name": "Israel",
+    "href": "https://www.datacentermap.com/israel/",
+    "dataCenterCount": 58
+  },
+  {
+    "name": "Monaco",
+    "href": "https://www.datacentermap.com/monaco/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Sri Lanka",
+    "href": "https://www.datacentermap.com/sri-lanka/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Russia",
+    "href": "https://www.datacentermap.com/russia/",
+    "dataCenterCount": 175
+  },
+  {
+    "name": "Moldova",
+    "href": "https://www.datacentermap.com/moldova/",
+    "dataCenterCount": 6
+  },
+  {
+    "name": "Ivory Coast",
+    "href": "https://www.datacentermap.com/ivory-coast/",
+    "dataCenterCount": 6
+  },
+  {
+    "name": "DR Congo",
+    "href": "https://www.datacentermap.com/dr-congo/",
+    "dataCenterCount": 4
+  },
+  {
+    "name": "Uganda",
+    "href": "https://www.datacentermap.com/uganda/",
+    "dataCenterCount": 4
+  },
+  {
+    "name": "Mozambique",
+    "href": "https://www.datacentermap.com/mozambique/",
+    "dataCenterCount": 6
+  },
+  {
+    "name": "Tanzania",
+    "href": "https://www.datacentermap.com/tanzania/",
+    "dataCenterCount": 11
+  },
+  {
+    "name": "Vietnam",
+    "href": "https://www.datacentermap.com/vietnam/",
+    "dataCenterCount": 39
+  },
+  {
+    "name": "Kenya",
+    "href": "https://www.datacentermap.com/kenya/",
+    "dataCenterCount": 19
+  },
+  {
+    "name": "Belgium",
+    "href": "https://www.datacentermap.com/belgium/",
+    "dataCenterCount": 48
+  },
+  {
+    "name": "Taiwan",
+    "href": "https://www.datacentermap.com/taiwan/",
+    "dataCenterCount": 37
+  },
+  {
+    "name": "Gibraltar",
+    "href": "https://www.datacentermap.com/gibraltar/",
+    "dataCenterCount": 6
+  },
+  {
+    "name": "Serbia",
+    "href": "https://www.datacentermap.com/serbia/",
+    "dataCenterCount": 13
+  },
+  {
+    "name": "Bangladesh",
+    "href": "https://www.datacentermap.com/bangladesh/",
+    "dataCenterCount": 15
+  },
+  {
+    "name": "Iceland",
+    "href": "https://www.datacentermap.com/iceland/",
+    "dataCenterCount": 12
+  },
+  {
+    "name": "Ireland",
+    "href": "https://www.datacentermap.com/ireland/",
+    "dataCenterCount": 128
+  },
+  {
+    "name": "Croatia",
+    "href": "https://www.datacentermap.com/croatia/",
+    "dataCenterCount": 15
+  },
+  {
+    "name": "Bolivia",
+    "href": "https://www.datacentermap.com/bolivia/",
+    "dataCenterCount": 5
+  },
+  {
+    "name": "Pakistan",
+    "href": "https://www.datacentermap.com/pakistan/",
+    "dataCenterCount": 27
+  },
+  {
+    "name": "Iran",
+    "href": "https://www.datacentermap.com/iran/",
+    "dataCenterCount": 20
+  },
+  {
+    "name": "Latvia",
+    "href": "https://www.datacentermap.com/latvia/",
+    "dataCenterCount": 24
+  },
+  {
+    "name": "Slovenia",
+    "href": "https://www.datacentermap.com/slovenia/",
+    "dataCenterCount": 20
+  },
+  {
+    "name": "Egypt",
+    "href": "https://www.datacentermap.com/egypt/",
+    "dataCenterCount": 13
+  },
+  {
+    "name": "Peru",
+    "href": "https://www.datacentermap.com/peru/",
+    "dataCenterCount": 14
+  },
+  {
+    "name": "Costa Rica",
+    "href": "https://www.datacentermap.com/costa-rica/",
+    "dataCenterCount": 12
+  },
+  {
+    "name": "Nepal",
+    "href": "https://www.datacentermap.com/nepal/",
+    "dataCenterCount": 10
+  },
+  {
+    "name": "Cambodia",
+    "href": "https://www.datacentermap.com/cambodia/",
+    "dataCenterCount": 10
+  },
+  {
+    "name": "Malta",
+    "href": "https://www.datacentermap.com/malta/",
+    "dataCenterCount": 10
+  },
+  {
+    "name": "Mauritius",
+    "href": "https://www.datacentermap.com/mauritius/",
+    "dataCenterCount": 10
+  },
+  {
+    "name": "Ghana",
+    "href": "https://www.datacentermap.com/ghana/",
+    "dataCenterCount": 8
+  },
+  {
+    "name": "Puerto Rico",
+    "href": "https://www.datacentermap.com/puerto-rico/",
+    "dataCenterCount": 8
+  },
+  {
+    "name": "Jordan",
+    "href": "https://www.datacentermap.com/jordan/",
+    "dataCenterCount": 8
+  },
+  {
+    "name": "Senegal",
+    "href": "https://www.datacentermap.com/senegal/",
+    "dataCenterCount": 7
+  },
+  {
+    "name": "Uruguay",
+    "href": "https://www.datacentermap.com/uruguay/",
+    "dataCenterCount": 10
+  },
+  {
+    "name": "Macedonia",
+    "href": "https://www.datacentermap.com/macedonia/",
+    "dataCenterCount": 7
+  },
+  {
+    "name": "Algeria",
+    "href": "https://www.datacentermap.com/algeria/",
+    "dataCenterCount": 6
+  },
+  {
+    "name": "Slovakia",
+    "href": "https://www.datacentermap.com/slovakia/",
+    "dataCenterCount": 13
+  },
+  {
+    "name": "Isle of Man",
+    "href": "https://www.datacentermap.com/isle-of-man/",
+    "dataCenterCount": 6
+  },
+  {
+    "name": "Ecuador",
+    "href": "https://www.datacentermap.com/ecuador/",
+    "dataCenterCount": 9
+  },
+  {
+    "name": "Venezuela",
+    "href": "https://www.datacentermap.com/venezuela/",
+    "dataCenterCount": 6
+  },
+  {
+    "name": "Myanmar",
+    "href": "https://www.datacentermap.com/myanmar/",
+    "dataCenterCount": 5
+  },
+  {
+    "name": "Bahrain",
+    "href": "https://www.datacentermap.com/bahrain/",
+    "dataCenterCount": 8
+  },
+  {
+    "name": "Tunisia",
+    "href": "https://www.datacentermap.com/tunisia/",
+    "dataCenterCount": 4
+  },
+  {
+    "name": "Albania",
+    "href": "https://www.datacentermap.com/albania/",
+    "dataCenterCount": 4
+  },
+  {
+    "name": "Reunion",
+    "href": "https://www.datacentermap.com/reunion/",
+    "dataCenterCount": 5
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "href": "https://www.datacentermap.com/trinidad-and-tobago/",
+    "dataCenterCount": 4
+  },
+  {
+    "name": "Liechtenstein",
+    "href": "https://www.datacentermap.com/liechtenstein/",
+    "dataCenterCount": 7
+  },
+  {
+    "name": "Kuwait",
+    "href": "https://www.datacentermap.com/kuwait/",
+    "dataCenterCount": 5
+  },
+  {
+    "name": "Qatar",
+    "href": "https://www.datacentermap.com/qatar/",
+    "dataCenterCount": 11
+  },
+  {
+    "name": "Djibouti",
+    "href": "https://www.datacentermap.com/djibouti/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Curacao",
+    "href": "https://www.datacentermap.com/curacao/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Libya",
+    "href": "https://www.datacentermap.com/libya/",
+    "dataCenterCount": 6
+  },
+  {
+    "name": "Rwanda",
+    "href": "https://www.datacentermap.com/rwanda/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Zambia",
+    "href": "https://www.datacentermap.com/zambia/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Kyrgyzstan",
+    "href": "https://www.datacentermap.com/kyrgyzstan/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Honduras",
+    "href": "https://www.datacentermap.com/honduras/",
+    "dataCenterCount": 4
+  },
+  {
+    "name": "Nicaragua",
+    "href": "https://www.datacentermap.com/nicaragua/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Azerbaijan",
+    "href": "https://www.datacentermap.com/azerbaijan/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Georgia",
+    "href": "https://www.datacentermap.com/georgia/",
+    "dataCenterCount": 4
+  },
+  {
+    "name": "Bahamas",
+    "href": "https://www.datacentermap.com/bahamas/",
+    "dataCenterCount": 4
+  },
+  {
+    "name": "Bhutan",
+    "href": "https://www.datacentermap.com/bhutan/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Armenia",
+    "href": "https://www.datacentermap.com/armenia/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Namibia",
+    "href": "https://www.datacentermap.com/namibia/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Guernsey",
+    "href": "https://www.datacentermap.com/guernsey/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "French Polynesia",
+    "href": "https://www.datacentermap.com/french-polynesia/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Belarus",
+    "href": "https://www.datacentermap.com/belarus/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Jersey",
+    "href": "https://www.datacentermap.com/jersey/",
+    "dataCenterCount": 5
+  },
+  {
+    "name": "Togo",
+    "href": "https://www.datacentermap.com/togo/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Cameroon",
+    "href": "https://www.datacentermap.com/cameroon/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Maldives",
+    "href": "https://www.datacentermap.com/maldives/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Brunei",
+    "href": "https://www.datacentermap.com/brunei/",
+    "dataCenterCount": 4
+  },
+  {
+    "name": "Afghanistan",
+    "href": "https://www.datacentermap.com/afghanistan/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Bermuda",
+    "href": "https://www.datacentermap.com/bermuda/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Laos",
+    "href": "https://www.datacentermap.com/laos/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Guyana",
+    "href": "https://www.datacentermap.com/guyana/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Lebanon",
+    "href": "https://www.datacentermap.com/lebanon/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Syria",
+    "href": "https://www.datacentermap.com/syria/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Martinique",
+    "href": "https://www.datacentermap.com/martinique/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Guinea",
+    "href": "https://www.datacentermap.com/guinea/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Burkina Faso",
+    "href": "https://www.datacentermap.com/burkina-faso/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Macau",
+    "href": "https://www.datacentermap.com/macau/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "French Guiana",
+    "href": "https://www.datacentermap.com/french-guiana/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Cayman Islands",
+    "href": "https://www.datacentermap.com/cayman-islands/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Andorra",
+    "href": "https://www.datacentermap.com/andorra/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Malawi",
+    "href": "https://www.datacentermap.com/malawi/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Papua New Guinea",
+    "href": "https://www.datacentermap.com/papua-new-guinea/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Republic of the Congo",
+    "href": "https://www.datacentermap.com/republic-of-the-congo/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Suriname",
+    "href": "https://www.datacentermap.com/suriname/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Palestine",
+    "href": "https://www.datacentermap.com/palestine/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Gabon",
+    "href": "https://www.datacentermap.com/gabon/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Mali",
+    "href": "https://www.datacentermap.com/mali/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Zimbabwe",
+    "href": "https://www.datacentermap.com/zimbabwe/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "Greenland",
+    "href": "https://www.datacentermap.com/greenland/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Equatorial Guinea",
+    "href": "https://www.datacentermap.com/equatorial-guinea/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Eswatini",
+    "href": "https://www.datacentermap.com/eswatini/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Jamaica",
+    "href": "https://www.datacentermap.com/jamaica/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Kosovo",
+    "href": "https://www.datacentermap.com/kosovo/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Solomon Islands",
+    "href": "https://www.datacentermap.com/solomon-islands/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Sudan",
+    "href": "https://www.datacentermap.com/sudan/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Lesotho",
+    "href": "https://www.datacentermap.com/lesotho/",
+    "dataCenterCount": 2
+  },
+  {
+    "name": "Seychelles",
+    "href": "https://www.datacentermap.com/seychelles/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Sierra Leone",
+    "href": "https://www.datacentermap.com/sierra-leone/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "Somalia",
+    "href": "https://www.datacentermap.com/somalia/",
+    "dataCenterCount": 1
+  },
+  {
+    "name": "US Virgin Islands",
+    "href": "https://www.datacentermap.com/us-virgin-islands/",
+    "dataCenterCount": 1
+  }
+]

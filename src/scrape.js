@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 
 const BASE_URL = 'https://www.datacentermap.com';
-const DB_PATH = path.join(__dirname, 'outputs', 'datacenters.db');
+const DB_PATH = path.join(__dirname, '..', 'data', 'datacenters.db');
 
 let SQL;
 

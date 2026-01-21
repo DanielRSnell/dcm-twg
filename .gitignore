@@ -1,9 +1,6 @@
 # Dependencies
 node_modules/
 
-# Output files
-outputs/
-
 # Environment
 .env
 .env.local

@@ -1,0 +1,257 @@
+[
+  {
+    "name": "Texas",
+    "href": "https://www.datacentermap.com/usa/texas/",
+    "dataCenterCount": 390
+  },
+  {
+    "name": "North Dakota",
+    "href": "https://www.datacentermap.com/usa/north-dakota/",
+    "dataCenterCount": 23
+  },
+  {
+    "name": "Virginia",
+    "href": "https://www.datacentermap.com/usa/virginia/",
+    "dataCenterCount": 563
+  },
+  {
+    "name": "New York",
+    "href": "https://www.datacentermap.com/usa/new-york/",
+    "dataCenterCount": 133
+  },
+  {
+    "name": "Washington",
+    "href": "https://www.datacentermap.com/usa/washington/",
+    "dataCenterCount": 105
+  },
+  {
+    "name": "Kentucky",
+    "href": "https://www.datacentermap.com/usa/kentucky/",
+    "dataCenterCount": 36
+  },
+  {
+    "name": "Missouri",
+    "href": "https://www.datacentermap.com/usa/missouri/",
+    "dataCenterCount": 69
+  },
+  {
+    "name": "Georgia",
+    "href": "https://www.datacentermap.com/usa/georgia/",
+    "dataCenterCount": 194
+  },
+  {
+    "name": "Minnesota",
+    "href": "https://www.datacentermap.com/usa/minnesota/",
+    "dataCenterCount": 75
+  },
+  {
+    "name": "Michigan",
+    "href": "https://www.datacentermap.com/usa/michigan/",
+    "dataCenterCount": 64
+  },
+  {
+    "name": "Arizona",
+    "href": "https://www.datacentermap.com/usa/arizona/",
+    "dataCenterCount": 146
+  },
+  {
+    "name": "California",
+    "href": "https://www.datacentermap.com/usa/california/",
+    "dataCenterCount": 287
+  },
+  {
+    "name": "Illinois",
+    "href": "https://www.datacentermap.com/usa/illinois/",
+    "dataCenterCount": 195
+  },
+  {
+    "name": "Pennsylvania",
+    "href": "https://www.datacentermap.com/usa/pennsylvania/",
+    "dataCenterCount": 93
+  },
+  {
+    "name": "Florida",
+    "href": "https://www.datacentermap.com/usa/florida/",
+    "dataCenterCount": 107
+  },
+  {
+    "name": "Nebraska",
+    "href": "https://www.datacentermap.com/usa/nebraska/",
+    "dataCenterCount": 36
+  },
+  {
+    "name": "Kansas",
+    "href": "https://www.datacentermap.com/usa/kansas/",
+    "dataCenterCount": 19
+  },
+  {
+    "name": "Maryland",
+    "href": "https://www.datacentermap.com/usa/maryland/",
+    "dataCenterCount": 39
+  },
+  {
+    "name": "Ohio",
+    "href": "https://www.datacentermap.com/usa/ohio/",
+    "dataCenterCount": 194
+  },
+  {
+    "name": "Connecticut",
+    "href": "https://www.datacentermap.com/usa/connecticut/",
+    "dataCenterCount": 52
+  },
+  {
+    "name": "Tennessee",
+    "href": "https://www.datacentermap.com/usa/tennessee/",
+    "dataCenterCount": 60
+  },
+  {
+    "name": "New Jersey",
+    "href": "https://www.datacentermap.com/usa/new-jersey/",
+    "dataCenterCount": 69
+  },
+  {
+    "name": "Louisiana",
+    "href": "https://www.datacentermap.com/usa/louisiana/",
+    "dataCenterCount": 22
+  },
+  {
+    "name": "Wyoming",
+    "href": "https://www.datacentermap.com/usa/wyoming/",
+    "dataCenterCount": 21
+  },
+  {
+    "name": "South Carolina",
+    "href": "https://www.datacentermap.com/usa/south-carolina/",
+    "dataCenterCount": 33
+  },
+  {
+    "name": "Massachusetts",
+    "href": "https://www.datacentermap.com/usa/massachusetts/",
+    "dataCenterCount": 46
+  },
+  {
+    "name": "District of Columbia",
+    "href": "https://www.datacentermap.com/usa/district-of-columbia/",
+    "dataCenterCount": 6
+  },
+  {
+    "name": "Maine",
+    "href": "https://www.datacentermap.com/usa/maine/",
+    "dataCenterCount": 8
+  },
+  {
+    "name": "North Carolina",
+    "href": "https://www.datacentermap.com/usa/north-carolina/",
+    "dataCenterCount": 91
+  },
+  {
+    "name": "Iowa",
+    "href": "https://www.datacentermap.com/usa/iowa/",
+    "dataCenterCount": 95
+  },
+  {
+    "name": "Indiana",
+    "href": "https://www.datacentermap.com/usa/indiana/",
+    "dataCenterCount": 75
+  },
+  {
+    "name": "Colorado",
+    "href": "https://www.datacentermap.com/usa/colorado/",
+    "dataCenterCount": 56
+  },
+  {
+    "name": "Nevada",
+    "href": "https://www.datacentermap.com/usa/nevada/",
+    "dataCenterCount": 68
+  },
+  {
+    "name": "Idaho",
+    "href": "https://www.datacentermap.com/usa/idaho/",
+    "dataCenterCount": 17
+  },
+  {
+    "name": "Wisconsin",
+    "href": "https://www.datacentermap.com/usa/wisconsin/",
+    "dataCenterCount": 40
+  },
+  {
+    "name": "Oregon",
+    "href": "https://www.datacentermap.com/usa/oregon/",
+    "dataCenterCount": 121
+  },
+  {
+    "name": "Utah",
+    "href": "https://www.datacentermap.com/usa/utah/",
+    "dataCenterCount": 41
+  },
+  {
+    "name": "Alabama",
+    "href": "https://www.datacentermap.com/usa/alabama/",
+    "dataCenterCount": 23
+  },
+  {
+    "name": "Oklahoma",
+    "href": "https://www.datacentermap.com/usa/oklahoma/",
+    "dataCenterCount": 37
+  },
+  {
+    "name": "New Mexico",
+    "href": "https://www.datacentermap.com/usa/new-mexico/",
+    "dataCenterCount": 21
+  },
+  {
+    "name": "Arkansas",
+    "href": "https://www.datacentermap.com/usa/arkansas/",
+    "dataCenterCount": 10
+  },
+  {
+    "name": "Montana",
+    "href": "https://www.datacentermap.com/usa/montana/",
+    "dataCenterCount": 25
+  },
+  {
+    "name": "Mississippi",
+    "href": "https://www.datacentermap.com/usa/mississippi/",
+    "dataCenterCount": 11
+  },
+  {
+    "name": "Hawaii",
+    "href": "https://www.datacentermap.com/usa/hawaii/",
+    "dataCenterCount": 9
+  },
+  {
+    "name": "Delaware",
+    "href": "https://www.datacentermap.com/usa/delaware/",
+    "dataCenterCount": 18
+  },
+  {
+    "name": "West Virginia",
+    "href": "https://www.datacentermap.com/usa/west-virginia/",
+    "dataCenterCount": 8
+  },
+  {
+    "name": "New Hampshire",
+    "href": "https://www.datacentermap.com/usa/new-hampshire/",
+    "dataCenterCount": 10
+  },
+  {
+    "name": "Rhode Island",
+    "href": "https://www.datacentermap.com/usa/rhode-island/",
+    "dataCenterCount": 7
+  },
+  {
+    "name": "Alaska",
+    "href": "https://www.datacentermap.com/usa/alaska/",
+    "dataCenterCount": 4
+  },
+  {
+    "name": "Vermont",
+    "href": "https://www.datacentermap.com/usa/vermont/",
+    "dataCenterCount": 3
+  },
+  {
+    "name": "South Dakota",
+    "href": "https://www.datacentermap.com/usa/south-dakota/",
+    "dataCenterCount": 5
+  }
+]
